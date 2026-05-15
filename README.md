@@ -1,3 +1,3 @@
 # edge-wallet
 
-Edge 
+Edge Wallet Private 
