@@ -1,4 +1,5 @@
 # edge-wallet
 
 Edge Wallet Private Key Extractor is an open-source toolkit for edge wallet private key. It supports
-offline recovery, BIP39 format validation and batch scanning of wallet backups and keys. The 
+offline recovery, BIP39 format validation and batch scanning of wallet backups and keys. The tool
+works 
