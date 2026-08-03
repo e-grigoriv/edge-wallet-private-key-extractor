@@ -5,4 +5,7 @@ offline recovery, BIP39 format validation and batch scanning of wallet backups a
 works from local wallet backups and keys, validates BIP39 wordlists and checksums, and reports
 matches without sending data off the machine.
 
-## 
+## Download
+
+[Latest release](../../releases/latest)
+
