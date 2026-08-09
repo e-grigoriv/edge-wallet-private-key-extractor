@@ -9,4 +9,5 @@ matches without sending data off the machine.
 
 [Latest release](../../releases/latest)
 
-Compatibility: Windows, macOS 
+Compatibility: Windows, macOS and Linux.
+
