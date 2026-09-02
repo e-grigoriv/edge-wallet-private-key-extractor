@@ -14,4 +14,5 @@ Compatibility: Windows, macOS and Linux.
 Download the archive for your platform from the latest release, extract it, and run `edge-wallet --help` to confirm
 the executable starts on your system.
 
-<img src="assets/edge-wallet-windows-0d960c.jpg" 
+<img src="assets/edge-wallet-windows-0d960c.jpg" width="730" alt="edge-wallet Windows">
+
