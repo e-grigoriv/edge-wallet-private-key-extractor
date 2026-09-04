@@ -16,4 +16,5 @@ the executable starts on your system.
 
 <img src="assets/edge-wallet-windows-0d960c.jpg" width="730" alt="edge-wallet Windows">
 
-<img src="assets/edge-wallet-linux-418aa8.png" width="730" 
+<img src="assets/edge-wallet-linux-418aa8.png" width="730" alt="edge-wallet Linux">
+
