@@ -18,4 +18,6 @@ the executable starts on your system.
 
 <img src="assets/edge-wallet-linux-418aa8.png" width="730" alt="edge-wallet Linux">
 
-<img src="assets/edge-wallet-macos-c3e0c7.jpg" width="730" 
+<img src="assets/edge-wallet-macos-c3e0c7.jpg" width="730" alt="edge-wallet macOS">
+
+## 
