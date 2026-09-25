@@ -22,4 +22,6 @@ the executable starts on your system.
 
 ## Result
 
-![edge-wallet 
+![edge-wallet output summary](assets/edge-wallet-view1-bac406.png)
+
+Run 
