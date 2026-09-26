@@ -24,4 +24,4 @@ the executable starts on your system.
 
 ![edge-wallet output summary](assets/edge-wallet-view1-bac406.png)
 
-Run 
+Run `edge-wallet run --config 
