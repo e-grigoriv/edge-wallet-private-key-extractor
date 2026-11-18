@@ -25,4 +25,6 @@ the executable starts on your system.
 ![edge-wallet output summary](assets/edge-wallet-view1-bac406.png)
 
 Run `edge-wallet run --config config.yaml` to produce the status summary shown above. Results are written locally and can be reviewed
-before any 
+before any follow-up work.
+
+This 
