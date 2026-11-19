@@ -27,4 +27,4 @@ the executable starts on your system.
 Run `edge-wallet run --config config.yaml` to produce the status summary shown above. Results are written locally and can be reviewed
 before any follow-up work.
 
-This 
+This release is 
