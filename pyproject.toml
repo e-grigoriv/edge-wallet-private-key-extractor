@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edge-wallet-private-key-extractor"
+version = "1.0.0"
+description = "Edge Wallet Private Key Extractor - offline recovery, BIP39 format validation and batch scanning of wallet backups and keys."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Edge Wallet Contributors" }]
+keywords = ["edge wallet private key", "bip39", "recovery", "offline"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+edge-wallet-private = "edgewallet.runner:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
